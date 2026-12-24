@@ -25,6 +25,7 @@ dnf5 -y install \
     dgop \
     dms \
     dms-greeter \
+    dux-edit \
     dux-files \
     greetd \
     gnome-keyring\
